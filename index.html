@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NTSYSTEMS PBX Network</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f4f4;
+    color:#000;
+    font-family:"Times New Roman", Times, serif;
+    line-height:1.6;
+}
+
+.top-banner{
+    background:#003366;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    border-bottom:4px solid #0099cc;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+header{
+    background:#fff;
+    border-bottom:6px solid #003366;
+    padding:30px 0;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.logo{
+    text-align:center;
+}
+
+.logo-circle{
+    width:120px;
+    height:120px;
+    margin:0 auto 20px;
+    border:8px solid #0099cc;
+    border-radius:50%;
+    position:relative;
+    overflow:hidden;
+}
+
+.logo-circle::before{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:12px;
+    height:3px;
+    background:#0099cc;
+    box-shadow:
+        0 8px #0099cc,
+        0 16px #0099cc,
+        0 24px #0099cc,
+        0 32px #0099cc,
+        0 40px #0099cc,
+        0 48px #0099cc,
+        0 56px #0099cc,
+        0 64px #0099cc,
+        0 72px #0099cc,
+        0 80px #0099cc;
+}
+
+.logo h1{
+    color:#003366;
+    font-size:42px;
+    letter-spacing:3px;
+}
+
+.logo p{
+    color:#555;
+}
+
+nav{
+    background:#003366;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav li{
+    border-right:1px solid rgba(255,255,255,.25);
+}
+
+nav li:last-child{
+    border-right:none;
+}
+
+nav a{
+    display:block;
+    padding:14px 24px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#005599;
+}
+
+.hero{
+    background:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h2{
+    color:#003366;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 30px;
+    background:#003366;
+    color:white;
+    text-decoration:none;
+    border:3px solid #0099cc;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#005599;
+}
+
+.section{
+    padding:60px 20px;
+}
+
+.section-title{
+    text-align:center;
+    color:#003366;
+    font-size:32px;
+    margin-bottom:35px;
+    border-bottom:2px solid #0099cc;
+    padding-bottom:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border:2px solid #003366;
+    padding:20px;
+}
+
+.card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.notice{
+    background:#ffffcc;
+    border:1px solid #999;
+    padding:12px;
+    margin-top:25px;
+    text-align:center;
+}
+
+.network-box{
+    background:white;
+    border:3px solid #003366;
+    padding:30px;
+}
+
+.network-box pre{
+    color:#003366;
+    font-family:"Courier New", monospace;
+    text-align:center;
+    overflow:auto;
+}
+
+.cta{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.cta h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.footer{
+    background:#e5e5e5;
+    border-top:4px solid #003366;
+    padding:30px;
+    text-align:center;
+    font-size:14px;
+}
+
+.footer a{
+    color:#003366;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.logo h1{
+    font-size:30px;
+}
+
+.hero h2{
+    font-size:30px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<div class="top-banner">
+    NTSYSTEMS PBX NETWORK INFORMATION CENTER
+</div>
+
+<header>
+    <div class="container">
+        <div class="logo">
+
+            <div class="logo-circle"></div>
+
+            <h1>NTSYSTEMS PBX</h1>
+
+            <p>Community Telecommunications Network</p>
+
+        </div>
+    </div>
+</header>
+
+<nav>
+<ul>
+    <li><a href="#subscribers">SUBSCRIBERS</a></li>
+    <li><a href="#carriers">CARRIERS</a></li>
+    <li><a href="https://directory.ntsystemspbx.xyz">DIRECTORY</a></li>
+    <li><a href="https://support.ntsystemspbx.xyz">SUPPORT</a></li>
+    <li><a href="#discord">DISCORD</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+    <h2>Welcome To The NTSYSTEMS PBX Network</h2>
+
+    <p>
+        NTSYSTEMS PBX is a community telecommunications network providing
+        voice services, PBX interconnection, SIP peering, extension routing,
+        and community collaboration. Join as a subscriber for service or
+        connect your own PBX as a carrier participant.
+    </p>
+
+</section>
+
+<section class="section" id="subscribers">
+
+<div class="container">
+
+<h2 class="section-title">SUBSCRIBER SERVICES</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>NETWORK EXTENSIONS</h3>
+<p>Receive a personal extension on the NTSYSTEMS PBX Network.</p>
+</div>
+
+<div class="card">
+<h3>SOFTPHONE ACCESS</h3>
+<p>Connect using SIP phones, mobile apps, desktop clients, and ATA devices.</p>
+</div>
+
+<div class="card">
+<h3>VOICEMAIL SERVICES</h3>
+<p>Access voicemail and messaging services across the network.</p>
+</div>
+
+<div class="card">
+<h3>NETWORK DIRECTORY</h3>
+<p>Locate subscribers, carriers, and network extensions.</p>
+</div>
+
+</div>
+
+<center>
+<a href="https://jira.ntsystemspbx.xyz" class="button">
+SUBSCRIBER SIGNUP
+</a>
+</center>
+
+<div class="notice">
+Subscriber registration is open to individuals, organizations,
+and businesses seeking service on the network.
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="carriers">
+
+<div class="container">
+
+<h2 class="section-title">CARRIER INTERCONNECTION SERVICES</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>SIP PEERING</h3>
+<p>Establish SIP trunk connectivity to the network.</p>
+</div>
+
+<div class="card">
+<h3>PBX INTEGRATION</h3>
+<p>Connect Asterisk, FreePBX, FusionPBX, Cisco, Avaya, and other SIP platforms.</p>
+</div>
+
+<div class="card">
+<h3>ROUTE EXCHANGE</h3>
+<p>Exchange extension ranges and routing information.</p>
+</div>
+
+<div class="card">
+<h3>COMMUNITY PARTICIPATION</h3>
+<p>Join a growing network of PBX operators and telecom enthusiasts.</p>
+</div>
+
+<div class="card">
+<h3>DIAL PLAN ROUTING</h3>
+<p>Route traffic between interconnected PBX systems.</p>
+</div>
+
+<div class="card">
+<h3>NETWORK EXPANSION</h3>
+<p>Help expand and strengthen the NTSYSTEMS PBX Network.</p>
+</div>
+
+</div>
+
+<center>
+<a href="https://jira.ntsystemspbx.xyz" class="button">
+CARRIER SIGNUP
+</a>
+</center>
+
+<div class="notice">
+Carrier participation is intended for PBX operators,
+organizations, telecom providers, and network administrators.
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">NETWORK OVERVIEW</h2>
+
+<div class="network-box">
+
+<pre>
+
+                 +----------------+
+                 | NTSYSTEMS PBX |
+                 | NETWORK CORE  |
+                 +-------+-------+
+                         |
+      +------------------+------------------+
+      |                  |                  |
+   +--+--+            +--+--+            +--+--+
+   |CAR A|            |CAR B|            |CAR C|
+   +--+--+            +--+--+            +--+--+
+      |                  |                  |
+ Subscribers       Subscribers       Subscribers
+
+</pre>
+
+<p style="text-align:center;">
+Subscribers connect through participating carriers,
+creating a unified telecommunications network.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="discord">
+
+<div class="container">
+
+<h2 class="section-title">COMMUNITY DISCORD SERVER</h2>
+
+<div class="network-box" style="text-align:center;">
+
+<h3 style="color:#003366;">
+Join Our Discord Server
+</h3>
+
+<br>
+
+<p>
+Connect with subscribers, carriers, PBX operators,
+and network administrators. Participate in discussions,
+receive announcements, and get community assistance.
+</p>
+
+<a href="https://discord.gg/zYB964Yc"
+target="_blank"
+class="button">
+JOIN OUR DISCORD SERVER
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">CONTACT & SUPPORT</h2>
+
+<div class="network-box" style="text-align:center;">
+
+<p>
+Want to email us?
+<br>
+<strong>support@ntsystemspbx.xyz</strong>
+</p>
+
+<br>
+
+<p>
+Want to call?
+<br>
+<strong>Dial 611 from any NTSYSTEMS PBX phone.</strong>
+</p>
+
+<a href="https://support.ntsystemspbx.xyz" class="button">
+VISIT SUPPORT CENTER
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">NETWORK DISCLAIMER</h2>
+
+<div class="network-box">
+
+<p>
+Access to NTSYSTEMS PBX services is intended for active
+subscribers and authorized carrier participants.
+</p>
+
+<br>
+
+<p>
+Users must maintain an active subscriber account or an
+approved carrier connection to utilize network services.
+</p>
+
+<br>
+
+<p>
+Subscribers utilizing their own PBX systems are responsible
+for properly configuring route patterns, dial plans,
+extension routing, SIP trunk settings, and related
+telecommunications configurations.
+</p>
+
+<br>
+
+<p>
+Improper routing configurations may prevent successful
+call completion and access to network features.
+</p>
+
+<br>
+
+<p>
+NTSYSTEMS PBX is not responsible for service interruptions,
+routing failures, call completion issues, or configuration
+errors resulting from customer-owned equipment, private PBX
+systems, SIP providers, carriers, or third-party services.
+</p>
+
+<br>
+
+<p>
+By connecting to the NTSYSTEMS PBX Network, participants
+acknowledge responsibility for maintaining proper system
+configuration and compliance with network policies.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Join The NTSYSTEMS PBX Community</h2>
+
+<p>
+Connect as a subscriber or carrier and become part of
+a growing telecommunications network.
+</p>
+
+<a href="https://jira.ntsystemspbx.xyz" class="button">
+GET STARTED
+</a>
+
+</section>
+
+<footer class="footer">
+
+<strong>NTSYSTEMS PBX NETWORK</strong>
+
+<br><br>
+
+Subscriber Registration
+<br>
+<a href="https://jira.ntsystemspbx.xyz">jira.ntsystemspbx.xyz</a>
+
+<br><br>
+
+Carrier Registration
+<br>
+<a href="https://jira.ntsystemspbx.xyz">jira.ntsystemspbx.xyz</a>
+
+<br><br>
+
+Directory
+<br>
+<a href="https://directory.ntsystemspbx.xyz">directory.ntsystemspbx.xyz</a>
+
+<br><br>
+
+Support
+<br>
+<a href="https://support.ntsystemspbx.xyz">support.ntsystemspbx.xyz</a>
+
+<br><br>
+
+Discord Community
+<br>
+<a href="https://discord.gg/zYB964Yc">discord.gg/zYB964Yc</a>
+
+<br><br>
+
+Want to email us?
+<strong>support@ntsystemspbx.xyz</strong>
+
+<br><br>
+
+Want to call?
+<strong>Dial 611 from any NTSYSTEMS PBX phone.</strong>
+
+<br><br>
+
+© 2026 NTSYSTEMS PBX. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
